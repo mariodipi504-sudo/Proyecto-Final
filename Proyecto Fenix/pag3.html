@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fenix Gym | Contacto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="encabezado">
+    <a href="index.html" class="logo">
+        <img src="img/logo.png" alt="Logo Fenix Gym">
+        <span>FENIX <b>GYM</b></span>
+    </a>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="pag1.html">Servicios</a>
+        <a href="pag2.html">Horarios</a>
+        <a href="pag3.html" class="activo">Contacto</a>
+        <a href="about_me.html">Sobre mí</a>
+    </nav>
+</header>
+
+<main class="contenedor">
+    <section class="titulo-pagina">
+        <h1>CONTACTA CON <span>NOSOTROS</span></h1>
+        <p>Escríbenos para compartir tus consultas o comentarios.</p>
+    </section>
+
+    <section class="contacto">
+        <div class="contacto-imagen">
+            <img src="img/gimnasio.jpg" alt="Fenix Gym">
+            <h2>¡COMIENZA TU CAMBIO!</h2>
+            <p>La disciplina de hoy es el resultado de mañana.</p>
+        </div>
+
+        <form id="formulario">
+            <h2>Formulario de contacto</h2>
+
+            <label for="nombre">Nombre completo:</label>
+            <input type="text" id="nombre" name="nombre"
+                   placeholder="Escribe tu nombre" required>
+
+            <label for="correo">Correo:</label>
+            <input type="email" id="correo" name="correo"
+                   placeholder="correo@gmail.com" required>
+
+            <label for="asunto">Asunto:</label>
+            <input type="text" id="asunto" name="asunto"
+                   placeholder="Motivo o Queja" required>
+
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" name="mensaje" rows="5"
+                      placeholder="Escribe tu mensaje" required></textarea>
+
+            <button type="submit" class="boton">ENVIAR MENSAJE</button>
+
+            <p id="resultado"></p>
+        </form>
+    </section>
+
+    <section class="imagen-extra">
+        <h2>FOTOGRAFÍA DEL GIMNASIO</h2>
+        <img src="img/entrenamiento.jpg" alt="Entrenamiento">
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Fenix Gym | Todos los derechos reservados -  Mario Díaz.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
